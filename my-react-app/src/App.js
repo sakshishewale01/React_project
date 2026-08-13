@@ -1,8 +1,11 @@
 
+import Sakshi from './sakshi';
 
 function App() {
   return (
-    <h1> Hello Sakshi Shewale-The upcoming Developer </h1>
+    <>
+    <Sakshi/>
+    </>
   );
 }
 
