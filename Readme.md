@@ -21,14 +21,3 @@ Start the Project: Once installed, run npm run dev to launch your React developm
 
 -----------------------------------------------------------------------------------------------------------------------
 
-If we want to build the project by using create-react-app ,then follow below steps:
-
-1] Terminal Open Karein: Apne VS Code mein terminal open karein.
-
-2] Command Run Karein: Yeh command type karein aur enter dabayein : npx create-react-app my-react-app (Note: Yaha 'my-react-app' ki jagah aap apna folder ka naam rakh sakte hain).
-
-3] Folder Mein Jayein: Jab installation pura ho jaye, toh us folder mein jane ke liye yeh command likhein: cd my-react-app
-
-4] Project Start Karein: Application ko run karne ke liye yeh command use karein: npm start
-
-Isse aapka development server start ho jayega aur project browser mein open ho jayega.
